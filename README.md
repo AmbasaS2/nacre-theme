@@ -1,4 +1,4 @@
-# 🦋 Nacre · v1.0
+# 🦋 Nacre_나비 자개 · v1.0
 
 An East Asian-inspired dark SillyTavern theme with black lacquer, mother-of-pearl inlays, plum blossoms and butterflies.
 
