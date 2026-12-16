@@ -1,10 +1,14 @@
 # 🦋 Nacre_나비 자개 · v1.0
 
-An East Asian-inspired dark SillyTavern theme with black lacquer, mother-of-pearl inlays, plum blossoms and butterflies.
+Butterflies, plum blossoms and rolling waves in three mother-of-pearl finishes.
 
-검은 옻칠과 오색 자개, 매화와 나비 문양을 담은 동양풍 다크 테마입니다.
+나비와 매화, 물결을 담은 나전칠기 테마입니다. 검은 옻칠과 백자개, 은백 세 가지로 제공해요.
 
-**[Download Nacre.json](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre.json)**
+**Download / 다운로드**
+
+- [Dark / 다크](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre.json)
+- [White Pearl / 백자개](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre-Pearl.json)
+- [Silver / 은백](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre-Silver.json)
 
 [한국어 설명서 및 미리보기](https://ambasas2.github.io/ko/nacre-theme.html) · [English guide & preview](https://ambasas2.github.io/en/nacre-theme.html)
 
