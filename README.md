@@ -10,9 +10,8 @@ Butterflies, plum blossoms and rolling waves in three mother-of-pearl finishes.
 - [White Pearl / 백자개](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre-Pearl.json)
 - [Silver / 은백](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre-Silver.json)
 
-**Guides & previews / 설명서 및 미리보기**
+**Guide & preview / 설명서 및 미리보기**
 
-- [다크 설명서 및 미리보기](https://ambasas2.github.io/ko/nacre-theme.html) · [Dark guide & preview](https://ambasas2.github.io/en/nacre-theme.html)
-- [라이트 설명서 및 미리보기](https://ambasas2.github.io/ko/nacre-light-theme.html) · [Light guide & preview](https://ambasas2.github.io/en/nacre-light-theme.html)
+[라이트·다크 미리보기](https://ambasas2.github.io/ko/nacre-theme.html) · [Light & dark preview](https://ambasas2.github.io/en/nacre-theme.html)
 
 Copyright © 2026 AmbasaS2 · [AGPL-3.0](LICENSE)
