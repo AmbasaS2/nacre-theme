@@ -1,4 +1,4 @@
-# 🦋 Nacre_나비 자개 · v1.0
+# 🦋 나비자개 · Nacre · v1.0
 
 Butterflies, plum blossoms and rolling waves in three mother-of-pearl finishes.
 
@@ -6,7 +6,7 @@ Butterflies, plum blossoms and rolling waves in three mother-of-pearl finishes.
 
 **Download / 다운로드**
 
-- [Dark / 다크](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre.json)
+- [Black Pearl / 흑자개](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre.json)
 - [White Pearl / 백자개](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre-Pearl.json)
 - [Silver / 은백](https://raw.githubusercontent.com/AmbasaS2/nacre-theme/main/Nacre-Silver.json)
 
